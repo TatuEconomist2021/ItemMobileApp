@@ -11,4 +11,11 @@
     <ProjectReference Include="..\Item.Core\Item.Core.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Extensions\" />
+    <Folder Include="Interfaces\" />
+    <Folder Include="Resources\Strings\" />
+    <Folder Include="Services\" />
+  </ItemGroup>
+
 </Project>
